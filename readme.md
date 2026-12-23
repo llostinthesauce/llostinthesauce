@@ -15,7 +15,7 @@ I build local-first AI tools on Apple Silicon, plus small apps for media and the
 
 **Contributing to:** [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Allostinthesauce), a public registry of open math problems with Lean proofs.
 
-#### Private projects
+#### Other projects
 
 - **Mycelium**: native macOS app for local AI chat and agent workspaces (SwiftUI, FastAPI). Its companion, **harness-lab**, is where I test and tune a local model for Mycelium's agent harness (MLX).
 - **Almanac**: an offline hub of small web apps I use for planning and notes.
