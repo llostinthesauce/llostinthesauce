@@ -17,8 +17,9 @@ I build local-first AI tools on Apple Silicon, plus small apps for media and the
 
 #### Private projects
 
-- **Mycelium**: native macOS app for local AI chat and agent workspaces (SwiftUI, FastAPI).
-- **harness-lab**: MLX fine-tuning of a local model for the agent harness inside Mycelium.
+- **Mycelium**: native macOS app for local AI chat and agent workspaces (SwiftUI, FastAPI). Its companion, **harness-lab**, is where I test and tune a local model for Mycelium's agent harness (MLX).
+- **Almanac**: an offline hub of small web apps I use for planning and notes.
+- **Also:** local music and video tools, browser games, and projects for e-ink displays, smart glasses and other home devices.
 
 **Stack:** Python · Swift / SwiftUI · C · TypeScript · MLX · llama.cpp
 
