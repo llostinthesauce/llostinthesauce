@@ -9,7 +9,7 @@ I build local-first AI tools on Apple Silicon, plus small apps for media and the
 - [**hearthbench**](https://github.com/llostinthesauce/hearthbench): serves, inventories, and benchmarks local LLMs on Apple Silicon (MLX and llama.cpp), with reproducible results.
 - [**home-audio**](https://github.com/llostinthesauce/home-audio): two home listening tools. **Apple Music Toolkit** handles cleanup, fingerprinting, MusicBrainz completeness checks, and iPod sync for a lossless library. **Cronos** is a one-page Sonos remote with sound presets, built for a family member who hates the Sonos app.
 - [**fm-guide**](https://github.com/llostinthesauce/fm-guide): a practical guide to `fm`, the Foundation Models CLI in macOS 27, covering limits, guided generation, and using `fm serve` as a local OpenAI-compatible endpoint.
-- [**longest-tunes**](https://github.com/llostinthesauce/longest-tunes): the longest melody in every 12-tone scale with no three notes evenly spaced in both time and pitch, with proofs in Lean.
+- [**longest-tunes**](https://github.com/llostinthesauce/longest-tunes): a search for the longest melody in each 12-tone scale with no three notes evenly spaced in both time and pitch, with Lean proofs for the scales solved so far.
 - [**llostinthesauce.github.io**](https://github.com/llostinthesauce/llostinthesauce.github.io): personal site.
 
 **Contributing to:** [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Allostinthesauce), a public registry of open maths problems with Lean proofs.
